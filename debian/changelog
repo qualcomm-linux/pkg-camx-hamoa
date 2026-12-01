@@ -1,8 +1,9 @@
-camx-hamoa (1.0.66+resolute-1) UNRELEASED; urgency=medium
+camx-hamoa (1.0.66+resolute-1) resolute; urgency=medium
 
+  [ Qualcomm Camera Team ]
   * New upstream release (261127)
 
- -- Qualcomm Camera Team <camx.deb.maintainers@qti.qualcomm.com>  Sun, 29 Nov 2026 15:57:45 +0530
+ -- GitHub Service Bot <githubservice@qti.qualcomm.com>  Tue, 01 Dec 2026 16:46:59 +0000
 
 camx-hamoa (1.0.62-1) resolute; urgency=medium
 
